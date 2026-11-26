@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="-HudwAG68d-8x4uRUqGr">
+    <mxGraphModel dx="1426" dy="766" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;classDiagram\ndirection LR\n\nclass cars_two {\n  «table»&lt;br&gt;cars_two\n  --\n  car_id : INT [PK, AI]\n  make : VARCHAR(50)\n  model : VARCHAR(50)\n  doors : INT\n  body_style : VARCHAR(30)\n}\n\nclass trucks_two {\n  «table»&lt;br&gt;trucks_two\n  --\n  truck_id : INT [PK, AI]\n  make : VARCHAR(50)\n  model : VARCHAR(50)\n  payload : DECIMAL(8,2)\n  bed_length : DECIMAL(5,2)\n}\n\nstyle cars_two fill:#008C95,stroke:#00666D,color:#FFFFFF\nstyle trucks_two fill:#F28C28,stroke:#C96B12,color:#FFFFFF&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="teqsQDynavHU-bv2cELP-18">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;span style=&quot;color: rgb(203, 201, 221); font-weight: 400; text-align: left; white-space: nowrap;&quot;&gt;«table»&lt;/span&gt;&lt;br style=&quot;padding: 0px; margin: 0px; color: rgb(203, 201, 221); font-weight: 400; text-align: left; white-space: nowrap;&quot;&gt;&lt;span style=&quot;color: rgb(203, 201, 221); font-weight: 400; text-align: left; white-space: nowrap;&quot;&gt;cars_two&lt;/span&gt;" mermaidId="n:cars_two" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#008C95;whiteSpace=wrap;fillColor=#008C95;strokeColor=#00666D;fontColor=#FFFFFF;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="&lt;b&gt;cars_two&lt;/b&gt;" id="teqsQDynavHU-bv2cELP-19">
+          <mxCell parent="teqsQDynavHU-bv2cELP-18" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#008C95;whiteSpace=wrap;fillColor=#008C95;strokeColor=#00666D;fontColor=#FFFFFF;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="219" width="234" x="309" y="270" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="teqsQDynavHU-bv2cELP-21" parent="teqsQDynavHU-bv2cELP-19" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="--" vertex="1">
+          <mxGeometry height="21" width="234" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-22" parent="teqsQDynavHU-bv2cELP-19" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="car_id : INT [PK, AI]" vertex="1">
+          <mxGeometry height="21" width="234" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-23" parent="teqsQDynavHU-bv2cELP-19" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="doors : INT" vertex="1">
+          <mxGeometry height="21" width="234" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-24" parent="teqsQDynavHU-bv2cELP-19" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="234" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-25" parent="teqsQDynavHU-bv2cELP-19" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="make : VARCHAR(50)" vertex="1">
+          <mxGeometry height="21" width="234" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-26" parent="teqsQDynavHU-bv2cELP-19" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="model : VARCHAR(50)" vertex="1">
+          <mxGeometry height="21" width="234" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-27" parent="teqsQDynavHU-bv2cELP-19" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="body_style : VARCHAR(30)" vertex="1">
+          <mxGeometry height="21" width="234" y="186" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;span style=&quot;color: rgb(203, 201, 221); font-weight: 400; text-align: left; white-space: nowrap;&quot;&gt;«table»&lt;/span&gt;&lt;br style=&quot;padding: 0px; margin: 0px; color: rgb(203, 201, 221); font-weight: 400; text-align: left; white-space: nowrap;&quot;&gt;&lt;span style=&quot;color: rgb(203, 201, 221); font-weight: 400; text-align: left; white-space: nowrap;&quot;&gt;trucks_two&lt;/span&gt;" mermaidId="n:trucks_two" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F28C28;whiteSpace=wrap;fillColor=#F28C28;strokeColor=#C96B12;fontColor=#FFFFFF;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="&lt;b&gt;trucks_two&lt;/b&gt;" id="teqsQDynavHU-bv2cELP-28">
+          <mxCell parent="teqsQDynavHU-bv2cELP-18" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F28C28;whiteSpace=wrap;fillColor=#F28C28;strokeColor=#C96B12;fontColor=#FFFFFF;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="219" width="247" x="302" y="550" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="teqsQDynavHU-bv2cELP-30" parent="teqsQDynavHU-bv2cELP-28" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="--" vertex="1">
+          <mxGeometry height="21" width="247" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-31" parent="teqsQDynavHU-bv2cELP-28" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="truck_id : INT [PK, AI]" vertex="1">
+          <mxGeometry height="21" width="247" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-32" parent="teqsQDynavHU-bv2cELP-28" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="247" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-33" parent="teqsQDynavHU-bv2cELP-28" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="make : VARCHAR(50)" vertex="1">
+          <mxGeometry height="21" width="247" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-34" parent="teqsQDynavHU-bv2cELP-28" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="model : VARCHAR(50)" vertex="1">
+          <mxGeometry height="21" width="247" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-35" parent="teqsQDynavHU-bv2cELP-28" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="payload : DECIMAL(8,2)" vertex="1">
+          <mxGeometry height="21" width="247" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="teqsQDynavHU-bv2cELP-36" parent="teqsQDynavHU-bv2cELP-28" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" value="bed_length : DECIMAL(5,2)" vertex="1">
+          <mxGeometry height="21" width="247" y="186" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
